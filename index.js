@@ -5,7 +5,3 @@ const dob = '30/09/2007'
 function sayName() {
     console.log('My Name is ' + name1)
 }
-
-function newFn() {
-    console.log('Hey I am a new fn')
-}
